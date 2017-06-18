@@ -13,5 +13,5 @@ Conceptos:
 -  **Schedulers:** Son despachadores centralizados para controlar la concurrencia, lo que nos permite coordinar cuando el cálculo ocurre (SetTimeout o requestAnimationFrame u otros).
  
 
-[http://www.intelygenz.es/introduccion-a-reactive-programming-con-rxjs-por-gustavo-marin/](http://www.intelygenz.es/introduccion-a-reactive-programming-con-rxjs-por-gustavo-marin/)
+[[1]http://www.intelygenz.es/introduccion-a-reactive-programming-con-rxjs-por-gustavo-marin/](http://www.intelygenz.es/introduccion-a-reactive-programming-con-rxjs-por-gustavo-marin/)
 
