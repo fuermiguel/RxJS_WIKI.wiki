@@ -5,12 +5,12 @@ Con esta librería trabajamos con **Observables** y manipular los stream con dif
 Podemos combinar el patrón Observer con el patrón Iterator y programación con collections, idela para el manejo de eventos asíncronos como colecciones.
 
 Conceptos:
--  **Observable:** Representa la idea de una invocación a una colección de futuros valores o eventos.
--  **Observer:** Es una colección de callbacks que sabe escuchar a los valores entregados por el Observable.
+-  **Observable:** Representa la idea de una colección invocable de valores o eventos futuros.
+-  **Observer:** Es una colección de callbacks que sabe escuchar los valores entregados por el Observable.
 -  **Subcription:** Representa la ejecución de un Observable, es principalmente útil para cancelar la ejecución.
--  **Operators:** Son funciones puras que permiten un estilo de programación funcional para tratar las colecciones con operaciones como map, filter, concat, flatMap, etc.
--  **Subject:** Es el equivalente a un EventEmitter, y la única forma de multidifundir un valor o evento a varios observadores.
--  **Schedulers:** Son despachadores centralizados para controlar la concurrencia, lo que nos permite coordinar cuando el cálculo ocurre (SetTimeout o requestAnimationFrame u otros).
+-  **Operators:** Son funciones puras que permiten un estilo de "programación funcional" para tratar las colecciones con operaciones como map, filter, concat, flatMap, etc.
+-  **Subject:** Es el equivalente a un EventEmitter, y la única forma de multidifundir un valor o evento a varios observers.
+-  **Schedulers:** Son "despachadores centralizados" para controlar la concurrencia, lo que nos permite coordinar cuando el cálculo ocurre (SetTimeout o requestAnimationFrame u otros).
  
 
 [[1]http://www.intelygenz.es/introduccion-a-reactive-programming-con-rxjs-por-gustavo-marin/](http://www.intelygenz.es/introduccion-a-reactive-programming-con-rxjs-por-gustavo-marin/)
