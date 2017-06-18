@@ -2,7 +2,7 @@ Es una librería para utilizar en la programación reactiva(Nuevo paradigma). Es
 
 Con esta librería trabajamos con **Observables** y manipular los stream con diferentes operadores como si fueran colecciones de datos.[1]
 
-Podemos combinar el patrón Observer con el patrón Iterator y programación con collections, idela para el manejo de secuencias de eventos.
+Podemos combinar el patrón Observer con el patrón Iterator y programación con collections, idela para el manejo de eventos asíncronos como colecciones.
 
 Conceptos:
 -  **Observable:** Representa la idea de una invocación a una colección de futuros valores o eventos.
