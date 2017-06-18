@@ -4,7 +4,7 @@ Con esta librería trabajamos con **Observables** y manipular los stream con dif
 
 Podemos combinar el patrón Observer con el patrón Iterator y programación con collections, idela para el manejo de eventos asíncronos como colecciones.
 
-Conceptos:
+Conceptos:[2]
 -  **Observable:** Representa la idea de una colección invocable de valores o eventos futuros.
 -  **Observer:** Es una colección de callbacks que sabe escuchar los valores entregados por el Observable.
 -  **Subcription:** Representa la ejecución de un Observable, es principalmente útil para cancelar la ejecución.
