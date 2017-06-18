@@ -1,0 +1,16 @@
+Es una librería para utilizar en la programación reactiva(Nuevo paradigma). Esto es en programas con flujos asíncronos. Estos fllujos se pueden observar y reaccionar en consecuencia. El concepto es que cualquier evento puede ser un stream.
+
+Con esta librería trabajamos con **Observables** y manipular los stream con diferentes operadores como si fueran colecciones de datos.[1]
+
+Podemos combinar el patrón Observer con el patrón Iterator y programación con collections, idela para el manejo de secuencias de eventos.
+
+Conceptos:
+-  **Observable:** Representa la idea de una invocación a una colección de futuros valores o eventos.
+-  **Observer:** Es una colección de callbacks que sabe escuchar a los valores entregados por el Observable.
+-  **Subcription:** Representa la ejecución de un Observable, es principalmente útil para cancelar la ejecución.
+-  **Operators:** Son funciones puras que permiten un estilo de programación funcional para tratar las colecciones con operaciones como map, filter, concat, flatMap, etc.
+-  **Subject:** Es el equivalente a un EventEmitter, y la única forma de multidifundir un valor o evento a varios observadores.
+-  **Schedulers:** Son despachadores centralizados para controlar la concurrencia, lo que nos permite coordinar cuando el cálculo ocurre (SetTimeout o requestAnimationFrame u otros).
+ 
+
+[[1]](http://www.intelygenz.es/introduccion-a-reactive-programming-con-rxjs-por-gustavo-marin/)
