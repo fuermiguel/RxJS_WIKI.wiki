@@ -14,4 +14,5 @@ Conceptos:
  
 
 [[1]http://www.intelygenz.es/introduccion-a-reactive-programming-con-rxjs-por-gustavo-marin/](http://www.intelygenz.es/introduccion-a-reactive-programming-con-rxjs-por-gustavo-marin/)
+[[2]https://medium.com/@jorgeucano/30-d%C3%ADas-con-rxjs-d%C3%ADa-1-e911e68f6063](https://medium.com/@jorgeucano/30-d%C3%ADas-con-rxjs-d%C3%ADa-1-e911e68f6063)
 
