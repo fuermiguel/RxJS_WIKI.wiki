@@ -1,4 +1,4 @@
-Es una librería para utilizar en la programación reactiva(Nuevo paradigma). Esto es en programas con flujos asíncronos. Estos fllujos se pueden observar y reaccionar en consecuencia. El concepto es que cualquier evento puede ser un stream.
+Es una librería para utilizar en la programación reactiva(Nuevo paradigma). Esto es en programas asíncronos con flujos Observables. Estos flujos se pueden observar y reaccionar en consecuencia. El concepto es que cualquier evento puede ser un stream.
 
 Con esta librería trabajamos con **Observables** y manipular los stream con diferentes operadores como si fueran colecciones de datos.[1]
 
